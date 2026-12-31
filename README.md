@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./singularity-hero-dark.svg">
-  <img alt="Anirudh M, software developer. A black hole drawn with one particle per day; 70 contributions in the last year." src="./singularity-hero-light.svg" width="100%">
+  <img alt="Anirudh M, software developer. A black hole drawn with one particle per day; 73 contributions in the last year." src="./singularity-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -18,7 +18,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./singularity-telemetry-dark.svg">
-  <img alt="70 contributions, 22 active days, longest streak 4 days, 3 years on GitHub. Busiest month: December 2026." src="./singularity-telemetry-light.svg" width="100%">
+  <img alt="73 contributions, 22 active days, longest streak 4 days, 3 years on GitHub. Busiest month: December 2026." src="./singularity-telemetry-light.svg" width="100%">
 </picture>
 </p>
 
