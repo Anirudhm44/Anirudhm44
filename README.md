@@ -7,7 +7,7 @@
 
 <p align="center"><b>Anirudh M</b> · Software developer (fresher): full stack, backend and cloud.</p>
 
-<p align="center"><a href="https://www.linkedin.com/in/anirudhm4"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge" alt="LinkedIn" height="28"></a> <a href="mailto:anirudhmadhavan13@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" alt="anirudhmadhavan13@gmail.com" height="28"></a> <a href="https://twitter.com/anirudhm4"><img src="https://img.shields.io/badge/Twitter-1DA1F2?logo=twitter&logoColor=white&style=for-the-badge" alt="Twitter" height="28"></a> <a href="https://github.com/Anirudhm44/Anirudhm44/issues/new?title=Question%3A+"><img src="https://img.shields.io/badge/Ask_me_a_question-238636?logo=github&logoColor=white&style=for-the-badge" alt="Ask me a question" height="28"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/anirudhm4"><img src="./linkedin.svg" alt="LinkedIn" height="28"></a> <a href="mailto:anirudhmadhavan13@gmail.com"><img src="./email.svg" alt="anirudhmadhavan13@gmail.com" height="28"></a> <a href="https://twitter.com/anirudhm4"><img src="./twitter.svg" alt="Twitter" height="28"></a> <a href="https://github.com/Anirudhm44/Anirudhm44/issues/new?title=Question%3A+"><img src="./ask.svg" alt="Ask me a question" height="28"></a></p>
 
 > **Mission brief.** I study Electrical and Electronics Engineering at Sri Sairam Engineering College, Chennai (2023–2027), and build things from sensor hardware up to enterprise apps.
 >
